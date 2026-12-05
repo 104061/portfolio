@@ -1,0 +1,66 @@
+// Kleurenpalet
+$wine: #590d22;
+$burgundy: #800f2f;
+$rose: #c9184a;
+$coral: #ff4d6d;
+$pink: #ffb3c1;
+
+$plum: #21191d;
+$charcoal: #45343b;
+$white: #f8f3f1;
+$dusty-pink: #eadde0;
+$text-muted: #88777d;
+$surface: #ffffff;
+
+$nav-overlay: #211f1f;
+
+// Vormgeving
+$radius-pill: 32px;
+$border-width: 1px;
+
+// Afmetingen
+$space-md: 20px;
+$nav-top: $space-md;
+$nav-height: 10vh;
+$nav-wrapper-width: 50%;
+$nav-wrapper-height: 8vh;
+$nav-wrapper-collapsed-width: 128px;
+$nav-grid-columns: 4;
+$section-height: 100vh;
+
+// Animaties
+$transition-nav: all 0.4s ease-in-out;
+$transition-nav-wrapper: ease-in-out 0.5s;
+
+// CSS custom properties: hiermee kun je op runtime nog thema's wisselen
+:root {
+	/* Primary palette */
+	--color-wine: #{$wine};
+	--color-burgundy: #{$burgundy};
+	--color-rose: #{$rose};
+	--color-coral: #{$coral};
+	--color-pink: #{$pink};
+
+	/* Neutrals */
+	--color-plum: #{$plum};
+	--color-charcoal: #{$charcoal};
+	--color-white: #{$white};
+	--color-dusty-pink: #{$dusty-pink};
+
+	/* Text */
+	--color-text: var(--color-plum);
+	--color-text-muted: #{$text-muted};
+	--color-text-inverse: #{$white};
+
+	/* Semantic */
+	--color-bg: var(--color-white);
+	--color-surface: #{$surface};
+	--color-border: var(--color-dusty-pink);
+
+	--color-primary: var(--color-burgundy);
+	--color-primary-hover: var(--color-rose);
+	--color-nav-bg: var(--color-wine);
+	--color-nav-pill: var(--color-pink);
+
+	background: var(--color-dusty-pink);
+}

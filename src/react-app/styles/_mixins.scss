@@ -1,0 +1,14 @@
+@use "variables" as *;
+
+@mixin flex-center($justify: center, $align: center) {
+	display: flex;
+	justify-content: $justify;
+	align-items: $align;
+}
+
+@mixin full-section($background) {
+	@include flex-center;
+	width: 100%;
+	height: $section-height;
+	background: $background;
+}

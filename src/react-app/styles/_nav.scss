@@ -1,0 +1,62 @@
+@use "variables" as *;
+@use "typography" as *;
+@use "mixins" as *;
+
+.nav {
+	@include flex-center;
+	position: fixed;
+	top: $nav-top;
+	width: 100%;
+	height: $nav-height;
+	transition: $transition-nav;
+
+	&.scrolled {
+		a {
+			display: none;
+		}
+
+		.nav-wrapper {
+			width: $nav-wrapper-collapsed-width;
+		}
+	}
+}
+
+.nav-title {
+	@include flex-center(flex-start);
+	display: none;
+	height: $nav-height;
+	margin: 0;
+
+	h1 {
+		font-size: $font-size-nav-title;
+		color: var(--color-text);
+	}
+}
+
+.nav-wrapper {
+	@include flex-center;
+	width: $nav-wrapper-width;
+	height: $nav-wrapper-height;
+	background: rgba($nav-overlay, 0.63);
+	border: $border-width solid var(--color-plum);
+	border-radius: $radius-pill;
+	transition: $transition-nav-wrapper;
+}
+
+.nav-buttons {
+	display: grid;
+	grid-template-columns: repeat($nav-grid-columns, 1fr);
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+
+	a {
+		text-align: center;
+		font-size: $font-size-nav-link;
+		text-decoration: none;
+		color: var(--color-dusty-pink);
+		border-radius: $radius-pill;
+	}
+}

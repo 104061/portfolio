@@ -1,0 +1,21 @@
+@use "mixins" as *;
+
+.hero {
+	@include full-section(var(--color-dusty-pink));
+}
+
+.about {
+	@include full-section(var(--color-charcoal));
+}
+
+.projects {
+	@include full-section(var(--color-dusty-pink));
+}
+
+.skills {
+	@include full-section(var(--color-charcoal));
+}
+
+.contact {
+	@include full-section(var(--color-dusty-pink));
+}
